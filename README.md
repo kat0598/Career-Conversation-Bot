@@ -1,12 +1,6 @@
 ---
-title: Career Conversation
-emoji: 🏃
-colorFrom: red
-colorTo: pink
-sdk: gradio
-sdk_version: 5.49.1
+title: career_conversation
 app_file: app.py
-pinned: false
+sdk: gradio
+sdk_version: 5.34.2
 ---
-
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
